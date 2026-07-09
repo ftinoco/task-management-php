@@ -1,7 +1,7 @@
 services:
   backend:
     build:
-      context: ./backend
+      context: ./docker/backend
     ports:
       - "4040:80"
     volumes:
